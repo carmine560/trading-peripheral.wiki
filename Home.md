@@ -1,3 +1,3 @@
-## To Do ##
+## To Do
 
-  * Exclude stop orders from extract_order_status()
+  * [ ] Exclude stop orders from extract_order_status()
