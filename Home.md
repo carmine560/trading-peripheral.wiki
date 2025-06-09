@@ -1,3 +1,3 @@
 ## To Do
 
-  * [ ] Support stop orders for extract_order_status()
+  * [x] Support stop orders for extract_order_status()
